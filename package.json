@@ -1,0 +1,23 @@
+{
+  "name": "deskpanel",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@astryxdesign/cli": "^0.7.22",
+    "@astryxdesign/core": "^0.7.22",
+    "@astryxdesign/theme-neutral": "^0.7.22",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.2"
+  },
+  "private": true
+}

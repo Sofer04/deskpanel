@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+data/
+__pycache__/
+*.py[cod]
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.idsig
+signing/
+build/
